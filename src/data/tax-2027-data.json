@@ -1,0 +1,2188 @@
+{
+  "meta": {
+    "dataset": "2027 US federal and state individual income tax figures for jadentrig.github.io/tax-calc-2027/",
+    "verified_date": "2026-12-26",
+    "verification_method": "Every federal figure was read from the IRS or SSA primary document listed in sources (PDF text extracted on the box), and each bracket table's printed base-tax amounts were recomputed and matched. State figures use the Tax Foundation table as of January 1, 2026 as the baseline, updated with documented 2026 mid-year cuts and January 1, 2027 changes from the cited trackers and state pages. Each state record labels the tax year of its rates.",
+    "disclaimer": "Informational only, not tax advice."
+  },
+  "sources": {
+    "rp_2027": "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf",
+    "ir_2027": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts",
+    "rp_2026": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+    "ir_2026": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill",
+    "notice_ret_2027": "https://www.irs.gov/pub/irs-drop/n-26-66.pdf",
+    "ir_ret_2027": "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500",
+    "hsa_2027": "https://www.irs.gov/pub/irs-drop/rp-26-24.pdf",
+    "hsa_2026": "https://www.irs.gov/pub/irs-drop/rp-25-19.pdf",
+    "pub969": "https://www.irs.gov/pub/irs-pdf/p969.pdf",
+    "ssa_2027": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+    "addl_medicare": "https://www.irs.gov/businesses/small-businesses-self-employed/questions-and-answers-for-the-additional-medicare-tax",
+    "senior": "https://www.irs.gov/newsroom/check-your-eligibility-for-the-new-enhanced-deduction-for-seniors",
+    "p15t_2027": "https://www.irs.gov/pub/irs-pdf/p15t.pdf",
+    "tf_states_2026": "https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/",
+    "mappr_2027": "https://www.mappr.co/state-income-tax-rates/",
+    "tpnet_2027": "https://taxpayers.net/guides/state-income-tax-changes-2027",
+    "co_sun": "https://coloradosun.com/2026/11/06/amendment-87-results-passes-graduated-income-tax/",
+    "hi_2027": "https://clearmoneyguide.com/hawaii-tax-brackets-2027/",
+    "ne_2027": "https://www.visaverge.com/taxes/nebraska-state-income-tax-2027-rates-brackets/",
+    "mt_2027": "https://www.halfpricesoft.com/2027/taxrate-montana-2027/",
+    "ga_2027": "https://clearmoneyguide.com/georgia-income-tax-rate-2027/",
+    "ga_wh_2027": "https://www.halfpricesoft.com/2027/taxrate-georgia-2027/",
+    "sc_2026": "https://clearmoneyguide.com/south-carolina-income-tax-rate-2026/",
+    "ar_2026": "https://www.incometaxpro.com/news/2026/arkansas-cuts-its-top-income-tax-rate-to-37-for-2026.htm",
+    "wv_2026": "https://tax.wv.gov/Individuals/Pages/PersonalIncomeTaxReductionBill.aspx",
+    "ut_2026": "https://www.incometaxpro.com/news/2026/utah-cuts-its-income-tax-rate-to-445-for-2026.htm",
+    "me_2026": "https://www.incometaxpro.com/news/2026/maine-revises-its-2026-tax-schedule-to-include-a-2-percent-high-income-surcharge.htm"
+  },
+  "federal": {
+    "tax_year_2027": {
+      "source_ids": [
+        "rp_2027",
+        "ir_2027"
+      ],
+      "ordinary_brackets": {
+        "single": [
+          {
+            "rate": 0.1,
+            "taxable_income_over": 0,
+            "taxable_income_not_over": 12800,
+            "base_tax": 0
+          },
+          {
+            "rate": 0.12,
+            "taxable_income_over": 12800,
+            "taxable_income_not_over": 52025,
+            "base_tax": 1280
+          },
+          {
+            "rate": 0.22,
+            "taxable_income_over": 52025,
+            "taxable_income_not_over": 109125,
+            "base_tax": 5987
+          },
+          {
+            "rate": 0.24,
+            "taxable_income_over": 109125,
+            "taxable_income_not_over": 208325,
+            "base_tax": 18549
+          },
+          {
+            "rate": 0.32,
+            "taxable_income_over": 208325,
+            "taxable_income_not_over": 264550,
+            "base_tax": 42357
+          },
+          {
+            "rate": 0.35,
+            "taxable_income_over": 264550,
+            "taxable_income_not_over": 661375,
+            "base_tax": 60349
+          },
+          {
+            "rate": 0.37,
+            "taxable_income_over": 661375,
+            "taxable_income_not_over": null,
+            "base_tax": 199237.75
+          }
+        ],
+        "mfj": [
+          {
+            "rate": 0.1,
+            "taxable_income_over": 0,
+            "taxable_income_not_over": 25600,
+            "base_tax": 0
+          },
+          {
+            "rate": 0.12,
+            "taxable_income_over": 25600,
+            "taxable_income_not_over": 104050,
+            "base_tax": 2560
+          },
+          {
+            "rate": 0.22,
+            "taxable_income_over": 104050,
+            "taxable_income_not_over": 218250,
+            "base_tax": 11974
+          },
+          {
+            "rate": 0.24,
+            "taxable_income_over": 218250,
+            "taxable_income_not_over": 416650,
+            "base_tax": 37098
+          },
+          {
+            "rate": 0.32,
+            "taxable_income_over": 416650,
+            "taxable_income_not_over": 529100,
+            "base_tax": 84714
+          },
+          {
+            "rate": 0.35,
+            "taxable_income_over": 529100,
+            "taxable_income_not_over": 793650,
+            "base_tax": 120698
+          },
+          {
+            "rate": 0.37,
+            "taxable_income_over": 793650,
+            "taxable_income_not_over": null,
+            "base_tax": 213290.5
+          }
+        ],
+        "mfs": [
+          {
+            "rate": 0.1,
+            "taxable_income_over": 0,
+            "taxable_income_not_over": 12800,
+            "base_tax": 0
+          },
+          {
+            "rate": 0.12,
+            "taxable_income_over": 12800,
+            "taxable_income_not_over": 52025,
+            "base_tax": 1280
+          },
+          {
+            "rate": 0.22,
+            "taxable_income_over": 52025,
+            "taxable_income_not_over": 109125,
+            "base_tax": 5987
+          },
+          {
+            "rate": 0.24,
+            "taxable_income_over": 109125,
+            "taxable_income_not_over": 208325,
+            "base_tax": 18549
+          },
+          {
+            "rate": 0.32,
+            "taxable_income_over": 208325,
+            "taxable_income_not_over": 264550,
+            "base_tax": 42357
+          },
+          {
+            "rate": 0.35,
+            "taxable_income_over": 264550,
+            "taxable_income_not_over": 396825,
+            "base_tax": 60349
+          },
+          {
+            "rate": 0.37,
+            "taxable_income_over": 396825,
+            "taxable_income_not_over": null,
+            "base_tax": 106645.25
+          }
+        ],
+        "hoh": [
+          {
+            "rate": 0.1,
+            "taxable_income_over": 0,
+            "taxable_income_not_over": 18250,
+            "base_tax": 0
+          },
+          {
+            "rate": 0.12,
+            "taxable_income_over": 18250,
+            "taxable_income_not_over": 69650,
+            "base_tax": 1825
+          },
+          {
+            "rate": 0.22,
+            "taxable_income_over": 69650,
+            "taxable_income_not_over": 109100,
+            "base_tax": 7993
+          },
+          {
+            "rate": 0.24,
+            "taxable_income_over": 109100,
+            "taxable_income_not_over": 208300,
+            "base_tax": 16672
+          },
+          {
+            "rate": 0.32,
+            "taxable_income_over": 208300,
+            "taxable_income_not_over": 264550,
+            "base_tax": 40480
+          },
+          {
+            "rate": 0.35,
+            "taxable_income_over": 264550,
+            "taxable_income_not_over": 661350,
+            "base_tax": 58480
+          },
+          {
+            "rate": 0.37,
+            "taxable_income_over": 661350,
+            "taxable_income_not_over": null,
+            "base_tax": 197360
+          }
+        ]
+      },
+      "ordinary_brackets_note": "The MFJ table also applies to surviving spouses. Thresholds are taxable income.",
+      "standard_deduction": {
+        "single": 16600,
+        "mfj": 33200,
+        "mfs": 16600,
+        "hoh": 24925,
+        "surviving_spouse": 33200
+      },
+      "additional_standard_deduction_aged_or_blind": {
+        "married_or_surviving_spouse_per_condition": 1700,
+        "unmarried_not_surviving_spouse_per_condition": 2100,
+        "note": "Per condition: one for age 65 or older, one for blindness."
+      },
+      "dependent_standard_deduction": {
+        "minimum": 1400,
+        "earned_income_plus": 500,
+        "rule": "Greater of $1,400 or earned income + $500, not more than the regular standard deduction for the filing status."
+      },
+      "senior_deduction_obbba": {
+        "amount_per_eligible_person": 6000,
+        "married_both_eligible": 12000,
+        "years": "2025 through 2028",
+        "phaseout_begins_magi_over": {
+          "other": 75000,
+          "mfj": 150000
+        },
+        "note": "Separate from the additional standard deduction for age 65+; not indexed.",
+        "source_ids": [
+          "senior"
+        ]
+      },
+      "personal_exemption": 0,
+      "long_term_capital_gains": {
+        "note": "maximum_zero_rate_amount is the top of taxable income taxed at 0%; maximum_15_percent_rate_amount is the top of taxable income taxed at 15%; above that, 20%.",
+        "mfj": {
+          "maximum_zero_rate_amount": 102100,
+          "maximum_15_percent_rate_amount": 633600
+        },
+        "surviving_spouse": {
+          "maximum_zero_rate_amount": 102100,
+          "maximum_15_percent_rate_amount": 633600
+        },
+        "mfs": {
+          "maximum_zero_rate_amount": 51050,
+          "maximum_15_percent_rate_amount": 316800
+        },
+        "hoh": {
+          "maximum_zero_rate_amount": 68350,
+          "maximum_15_percent_rate_amount": 598400
+        },
+        "single": {
+          "maximum_zero_rate_amount": 51050,
+          "maximum_15_percent_rate_amount": 563200
+        },
+        "estates_and_trusts": {
+          "maximum_zero_rate_amount": 3400,
+          "maximum_15_percent_rate_amount": 16750
+        }
+      },
+      "child_tax_credit": {
+        "maximum_per_child": 2300,
+        "maximum_refundable_per_child": 1800
+      },
+      "earned_income_credit": {
+        "by_qualifying_children": {
+          "none": {
+            "earned_income_amount": 8960,
+            "max_credit": 685,
+            "phaseout_start_mfj": 18730,
+            "phaseout_end_mfj": 27684,
+            "phaseout_start_other": 11210,
+            "phaseout_end_other": 20164
+          },
+          "one": {
+            "earned_income_amount": 13450,
+            "max_credit": 4573,
+            "phaseout_start_mfj": 32170,
+            "phaseout_end_mfj": 60787,
+            "phaseout_start_other": 24660,
+            "phaseout_end_other": 53277
+          },
+          "two": {
+            "earned_income_amount": 18880,
+            "max_credit": 7552,
+            "phaseout_start_mfj": 32170,
+            "phaseout_end_mfj": 68029,
+            "phaseout_start_other": 24660,
+            "phaseout_end_other": 60519
+          },
+          "three_or_more": {
+            "earned_income_amount": 18880,
+            "max_credit": 8496,
+            "phaseout_start_mfj": 32170,
+            "phaseout_end_mfj": 72512,
+            "phaseout_start_other": 24660,
+            "phaseout_end_other": 65002
+          }
+        },
+        "investment_income_limit": 12600
+      },
+      "amt": {
+        "exemption_mfj": 144700,
+        "exemption_unmarried": 93000,
+        "exemption_mfs": 72350,
+        "phaseout_start_mfj": 1031900,
+        "phaseout_start_unmarried": 515950
+      },
+      "health_fsa": {
+        "salary_reduction_limit": 3500,
+        "carryover_max": 700
+      },
+      "retirement": {
+        "source_ids": [
+          "notice_ret_2027",
+          "ir_ret_2027"
+        ],
+        "elective_deferral_401k_403b_457_tsp": 25500,
+        "catch_up_age_50_plus": 8500,
+        "total_age_50_plus": 34000,
+        "super_catch_up_age_60_63": 11750,
+        "total_age_60_63": 37250,
+        "defined_contribution_415c_limit": 75000,
+        "annual_compensation_limit_401a17": 375000,
+        "roth_catch_up_prior_year_wage_threshold": 155000,
+        "ira_contribution_limit": 7500,
+        "ira_catch_up_age_50_plus": 1100,
+        "ira_total_age_50_plus": 8600,
+        "simple_deferral_limit": 17500,
+        "simple_higher_limit_certain_employers": 19100,
+        "traditional_ira_deduction_phaseout": {
+          "single_covered_by_workplace_plan": [
+            83000,
+            93000
+          ],
+          "mfj_contributor_covered": [
+            133000,
+            153000
+          ],
+          "contributor_not_covered_spouse_covered": [
+            250000,
+            260000
+          ],
+          "mfs_covered": [
+            0,
+            10000
+          ]
+        },
+        "roth_ira_phaseout": {
+          "single_hoh": [
+            158000,
+            173000
+          ],
+          "mfj": [
+            250000,
+            260000
+          ],
+          "mfs": [
+            0,
+            10000
+          ]
+        }
+      },
+      "hsa": {
+        "source_ids": [
+          "hsa_2027",
+          "pub969"
+        ],
+        "self_only": 4500,
+        "family": 9000,
+        "catch_up_age_55_plus": 1000,
+        "catch_up_note": "The $1,000 age-55 additional contribution is set by statute (IRC 223(b)(3)) and is not inflation-adjusted; confirmed in IRS Publication 969.",
+        "hdhp_min_deductible": {
+          "self_only": 1750,
+          "family": 3500
+        },
+        "hdhp_max_out_of_pocket": {
+          "self_only": 8700,
+          "family": 17400
+        }
+      },
+      "payroll_fica": {
+        "source_ids": [
+          "ssa_2027",
+          "addl_medicare"
+        ],
+        "social_security_wage_base": 192300,
+        "social_security_employee_rate": 0.062,
+        "social_security_self_employed_rate": 0.124,
+        "medicare_employee_rate": 0.0145,
+        "medicare_self_employed_rate": 0.029,
+        "additional_medicare_rate": 0.009,
+        "additional_medicare_thresholds": {
+          "single": 200000,
+          "hoh": 200000,
+          "mfj": 250000,
+          "mfs": 125000,
+          "qualifying_surviving_spouse": 200000
+        },
+        "additional_medicare_note": "Thresholds are statutory and not indexed for inflation.",
+        "employee_combined_fica_rate": 0.0765,
+        "quarter_of_coverage": 1970,
+        "cola_2027_percent": 3.6
+      },
+      "withholding_pub_15t_2027": {
+        "source_ids": [
+          "p15t_2027"
+        ],
+        "note": "Publication 15-T for 2027 is published. Percentage-method line 1g adjustment when the Form W-4 Step 2 box is not checked.",
+        "line_1g_adjustment_if_step2_not_checked": {
+          "mfj": 12900,
+          "other": 8600
+        },
+        "pre_2020_w4_allowance_amount": 4300
+      },
+      "other": {
+        "estate_basic_exclusion": 15480000,
+        "gift_annual_exclusion": 20000,
+        "foreign_earned_income_exclusion": 137300
+      }
+    },
+    "tax_year_2026_baseline": {
+      "source_ids": [
+        "rp_2026",
+        "ir_2026",
+        "hsa_2026",
+        "ssa_2027",
+        "notice_ret_2027"
+      ],
+      "ordinary_brackets": {
+        "single": [
+          {
+            "rate": 0.1,
+            "taxable_income_over": 0,
+            "taxable_income_not_over": 12400,
+            "base_tax": 0
+          },
+          {
+            "rate": 0.12,
+            "taxable_income_over": 12400,
+            "taxable_income_not_over": 50400,
+            "base_tax": 1240
+          },
+          {
+            "rate": 0.22,
+            "taxable_income_over": 50400,
+            "taxable_income_not_over": 105700,
+            "base_tax": 5800
+          },
+          {
+            "rate": 0.24,
+            "taxable_income_over": 105700,
+            "taxable_income_not_over": 201775,
+            "base_tax": 17966
+          },
+          {
+            "rate": 0.32,
+            "taxable_income_over": 201775,
+            "taxable_income_not_over": 256225,
+            "base_tax": 41024
+          },
+          {
+            "rate": 0.35,
+            "taxable_income_over": 256225,
+            "taxable_income_not_over": 640600,
+            "base_tax": 58448
+          },
+          {
+            "rate": 0.37,
+            "taxable_income_over": 640600,
+            "taxable_income_not_over": null,
+            "base_tax": 192979.25
+          }
+        ],
+        "mfj": [
+          {
+            "rate": 0.1,
+            "taxable_income_over": 0,
+            "taxable_income_not_over": 24800,
+            "base_tax": 0
+          },
+          {
+            "rate": 0.12,
+            "taxable_income_over": 24800,
+            "taxable_income_not_over": 100800,
+            "base_tax": 2480
+          },
+          {
+            "rate": 0.22,
+            "taxable_income_over": 100800,
+            "taxable_income_not_over": 211400,
+            "base_tax": 11600
+          },
+          {
+            "rate": 0.24,
+            "taxable_income_over": 211400,
+            "taxable_income_not_over": 403550,
+            "base_tax": 35932
+          },
+          {
+            "rate": 0.32,
+            "taxable_income_over": 403550,
+            "taxable_income_not_over": 512450,
+            "base_tax": 82048
+          },
+          {
+            "rate": 0.35,
+            "taxable_income_over": 512450,
+            "taxable_income_not_over": 768700,
+            "base_tax": 116896
+          },
+          {
+            "rate": 0.37,
+            "taxable_income_over": 768700,
+            "taxable_income_not_over": null,
+            "base_tax": 206583.5
+          }
+        ],
+        "mfs": [
+          {
+            "rate": 0.1,
+            "taxable_income_over": 0,
+            "taxable_income_not_over": 12400,
+            "base_tax": 0
+          },
+          {
+            "rate": 0.12,
+            "taxable_income_over": 12400,
+            "taxable_income_not_over": 50400,
+            "base_tax": 1240
+          },
+          {
+            "rate": 0.22,
+            "taxable_income_over": 50400,
+            "taxable_income_not_over": 105700,
+            "base_tax": 5800
+          },
+          {
+            "rate": 0.24,
+            "taxable_income_over": 105700,
+            "taxable_income_not_over": 201775,
+            "base_tax": 17966
+          },
+          {
+            "rate": 0.32,
+            "taxable_income_over": 201775,
+            "taxable_income_not_over": 256225,
+            "base_tax": 41024
+          },
+          {
+            "rate": 0.35,
+            "taxable_income_over": 256225,
+            "taxable_income_not_over": 384350,
+            "base_tax": 58448
+          },
+          {
+            "rate": 0.37,
+            "taxable_income_over": 384350,
+            "taxable_income_not_over": null,
+            "base_tax": 103291.75
+          }
+        ],
+        "hoh": [
+          {
+            "rate": 0.1,
+            "taxable_income_over": 0,
+            "taxable_income_not_over": 17700,
+            "base_tax": 0
+          },
+          {
+            "rate": 0.12,
+            "taxable_income_over": 17700,
+            "taxable_income_not_over": 67450,
+            "base_tax": 1770
+          },
+          {
+            "rate": 0.22,
+            "taxable_income_over": 67450,
+            "taxable_income_not_over": 105700,
+            "base_tax": 7740
+          },
+          {
+            "rate": 0.24,
+            "taxable_income_over": 105700,
+            "taxable_income_not_over": 201750,
+            "base_tax": 16155
+          },
+          {
+            "rate": 0.32,
+            "taxable_income_over": 201750,
+            "taxable_income_not_over": 256200,
+            "base_tax": 39207
+          },
+          {
+            "rate": 0.35,
+            "taxable_income_over": 256200,
+            "taxable_income_not_over": 640600,
+            "base_tax": 56631
+          },
+          {
+            "rate": 0.37,
+            "taxable_income_over": 640600,
+            "taxable_income_not_over": null,
+            "base_tax": 191171
+          }
+        ]
+      },
+      "standard_deduction": {
+        "single": 16100,
+        "mfj": 32200,
+        "mfs": 16100,
+        "hoh": 24150,
+        "surviving_spouse": 32200
+      },
+      "additional_standard_deduction_aged_or_blind": {
+        "married_or_surviving_spouse_per_condition": 1650,
+        "unmarried_not_surviving_spouse_per_condition": 2050
+      },
+      "dependent_standard_deduction": {
+        "minimum": 1350,
+        "earned_income_plus": 450
+      },
+      "long_term_capital_gains": {
+        "mfj": {
+          "maximum_zero_rate_amount": 98900,
+          "maximum_15_percent_rate_amount": 613700
+        },
+        "mfs": {
+          "maximum_zero_rate_amount": 49450,
+          "maximum_15_percent_rate_amount": 306850
+        },
+        "hoh": {
+          "maximum_zero_rate_amount": 66200,
+          "maximum_15_percent_rate_amount": 579600
+        },
+        "single": {
+          "maximum_zero_rate_amount": 49450,
+          "maximum_15_percent_rate_amount": 545500
+        }
+      },
+      "child_tax_credit": {
+        "maximum_per_child": 2200
+      },
+      "earned_income_credit_max_three_or_more": 8231,
+      "retirement": {
+        "elective_deferral_401k_403b_457_tsp": 24500,
+        "catch_up_age_50_plus": 8000,
+        "super_catch_up_age_60_63": 11250,
+        "ira_contribution_limit": 7500,
+        "ira_catch_up_age_50_plus": 1100,
+        "note": "2026 retirement figures are the 'increased from' values printed in Notice 2026-66 and IR-2026-136."
+      },
+      "hsa": {
+        "self_only": 4400,
+        "family": 8750,
+        "catch_up_age_55_plus": 1000
+      },
+      "payroll_fica": {
+        "social_security_wage_base": 184500
+      },
+      "health_fsa": {
+        "salary_reduction_limit": 3400,
+        "carryover_max": 680
+      }
+    }
+  },
+  "states": {
+    "count": 51,
+    "baseline_note": "Unless rates_tax_year says 2027, the rates are the latest enacted rates in effect for 2026 and carried into 2027 because no 2027 change was found. Deduction and exemption summaries are Tax Foundation figures as of January 1, 2026 unless the text names another year. Many states index deductions and brackets, so 2027 deduction amounts may differ.",
+    "type_counts": {
+      "progressive": 28,
+      "none": 9,
+      "flat": 14
+    },
+    "jurisdictions": [
+      {
+        "code": "AL",
+        "name": "Alabama",
+        "type": "progressive",
+        "rates_tax_year": 2026,
+        "rates": {
+          "min_rate": 0.02,
+          "max_rate": 0.05
+        },
+        "deduction_exemption_summary": "TY2026: standard deduction $3,000 single / $8,500 joint; personal exemption $1,500 single / $3,000 joint; dependent $1,000.",
+        "scheduled_or_recent_changes": "No 2027 change found.",
+        "source_ids": [
+          "tf_states_2026",
+          "mappr_2027"
+        ],
+        "confidence": "verified_secondary",
+        "brackets_single": [
+          {
+            "rate": 0.02,
+            "over": 0
+          },
+          {
+            "rate": 0.04,
+            "over": 500
+          },
+          {
+            "rate": 0.05,
+            "over": 3000
+          }
+        ]
+      },
+      {
+        "code": "AK",
+        "name": "Alaska",
+        "type": "none",
+        "rates_tax_year": 2027,
+        "rates": {
+          "rate": 0
+        },
+        "deduction_exemption_summary": "No individual income tax on wages.",
+        "scheduled_or_recent_changes": "None.",
+        "source_ids": [
+          "tf_states_2026",
+          "mappr_2027"
+        ],
+        "confidence": "verified_secondary"
+      },
+      {
+        "code": "AZ",
+        "name": "Arizona",
+        "type": "flat",
+        "rates_tax_year": 2026,
+        "rates": {
+          "rate": 0.025
+        },
+        "deduction_exemption_summary": "TY2026: standard deduction $8,350 single / $16,700 joint; dependent credit $100.",
+        "scheduled_or_recent_changes": "No 2027 change found.",
+        "source_ids": [
+          "tf_states_2026",
+          "mappr_2027"
+        ],
+        "confidence": "verified_secondary"
+      },
+      {
+        "code": "AR",
+        "name": "Arkansas",
+        "type": "progressive",
+        "rates_tax_year": 2026,
+        "rates": {
+          "min_rate": 0.0,
+          "max_rate": 0.037
+        },
+        "deduction_exemption_summary": "TY2026 (Tax Foundation, as of Jan 1, 2026): standard deduction $2,470 single / $4,940 joint; personal tax credit $29 single.",
+        "scheduled_or_recent_changes": "Top rate cut from 3.9% to 3.7% for tax year 2026 (HB 1001 / SB 1, signed May 6, 2026). No separate 2027 change found; 2027 indexed thresholds not verified.",
+        "source_ids": [
+          "tf_states_2026",
+          "mappr_2027",
+          "ar_2026"
+        ],
+        "confidence": "verified_secondary",
+        "notes": "Arkansas uses a Standard Income Table for net taxable income of $94,700 or less and an Upper Income Table above that. 2026 Standard table: 0% to $5,599; 2% $5,600-$11,199; 3% $11,200-$15,999; 3.4% $16,000-$26,399; 3.7% $26,400-$94,700."
+      },
+      {
+        "code": "CA",
+        "name": "California",
+        "type": "progressive",
+        "rates_tax_year": 2026,
+        "rates": {
+          "min_rate": 0.01,
+          "max_rate": 0.133
+        },
+        "deduction_exemption_summary": "TY2026: standard deduction $5,540 single / $11,080 joint; exemption credit $153 single.",
+        "scheduled_or_recent_changes": "No 2027 rate change; Mappr reports 2027 EDD withholding tables unchanged. Top 13.3% includes the 1% Mental Health Services Tax on taxable income over $1,000,000. Voters made the top rates permanent.",
+        "source_ids": [
+          "tf_states_2026",
+          "mappr_2027"
+        ],
+        "confidence": "verified_secondary",
+        "notes": "California SDI payroll tax is separate from income tax.",
+        "brackets_single": [
+          {
+            "rate": 0.01,
+            "over": 0
+          },
+          {
+            "rate": 0.02,
+            "over": 11079
+          },
+          {
+            "rate": 0.04,
+            "over": 26264
+          },
+          {
+            "rate": 0.06,
+            "over": 41452
+          },
+          {
+            "rate": 0.08,
+            "over": 57542
+          },
+          {
+            "rate": 0.093,
+            "over": 72724
+          },
+          {
+            "rate": 0.103,
+            "over": 371479
+          },
+          {
+            "rate": 0.113,
+            "over": 445771
+          },
+          {
+            "rate": 0.123,
+            "over": 742953
+          },
+          {
+            "rate": 0.133,
+            "over": 1000000
+          }
+        ]
+      },
+      {
+        "code": "CO",
+        "name": "Colorado",
+        "type": "progressive",
+        "rates_tax_year": 2027,
+        "rates": {
+          "min_rate": 0.037,
+          "max_rate": 0.084
+        },
+        "deduction_exemption_summary": "TY2026: Colorado standard deduction follows the federal standard deduction ($16,100 single / $32,200 joint per Tax Foundation).",
+        "scheduled_or_recent_changes": "2026: flat 4.40%. From tax years beginning on or after Jan 1, 2027, Amendment 87 (approved by voters Nov 2026) replaces the flat rate with six brackets. Mappr reports a legal challenge pending.",
+        "source_ids": [
+          "tf_states_2026",
+          "mappr_2027",
+          "co_sun",
+          "tpnet_2027"
+        ],
+        "confidence": "verified_secondary",
+        "notes": "Same thresholds for all filing statuses per Mappr. FAMLI paid-leave premium is a separate payroll deduction.",
+        "brackets_single": [
+          {
+            "rate": 0.037,
+            "over": 0,
+            "not_over": 25000
+          },
+          {
+            "rate": 0.042,
+            "over": 25000,
+            "not_over": 100000
+          },
+          {
+            "rate": 0.044,
+            "over": 100000,
+            "not_over": 500000
+          },
+          {
+            "rate": 0.074,
+            "over": 500000,
+            "not_over": 750000
+          },
+          {
+            "rate": 0.079,
+            "over": 750000,
+            "not_over": 1000000
+          },
+          {
+            "rate": 0.084,
+            "over": 1000000,
+            "not_over": null
+          }
+        ]
+      },
+      {
+        "code": "CT",
+        "name": "Connecticut",
+        "type": "progressive",
+        "rates_tax_year": 2026,
+        "rates": {
+          "min_rate": 0.02,
+          "max_rate": 0.0699
+        },
+        "deduction_exemption_summary": "No standard deduction; TY2026 personal exemption $15,000 single / $24,000 joint (phases out at higher incomes).",
+        "scheduled_or_recent_changes": "No 2027 change; Mappr reports 2027 withholding unchanged from 2026.",
+        "source_ids": [
+          "tf_states_2026",
+          "mappr_2027"
+        ],
+        "confidence": "verified_secondary",
+        "brackets_single": [
+          {
+            "rate": 0.02,
+            "over": 0
+          },
+          {
+            "rate": 0.045,
+            "over": 10000
+          },
+          {
+            "rate": 0.055,
+            "over": 50000
+          },
+          {
+            "rate": 0.06,
+            "over": 100000
+          },
+          {
+            "rate": 0.065,
+            "over": 200000
+          },
+          {
+            "rate": 0.069,
+            "over": 250000
+          },
+          {
+            "rate": 0.0699,
+            "over": 500000
+          }
+        ]
+      },
+      {
+        "code": "DE",
+        "name": "Delaware",
+        "type": "progressive",
+        "rates_tax_year": 2026,
+        "rates": {
+          "min_rate": 0.0,
+          "max_rate": 0.066
+        },
+        "deduction_exemption_summary": "TY2026: standard deduction $3,250 single / $6,500 joint; personal credit $110.",
+        "scheduled_or_recent_changes": "No 2027 change found.",
+        "source_ids": [
+          "tf_states_2026",
+          "mappr_2027"
+        ],
+        "confidence": "verified_secondary",
+        "notes": "0% on the first $2,000 of taxable income.",
+        "brackets_single": [
+          {
+            "rate": 0.0,
+            "over": 0
+          },
+          {
+            "rate": 0.022,
+            "over": 2000
+          },
+          {
+            "rate": 0.039,
+            "over": 5000
+          },
+          {
+            "rate": 0.048,
+            "over": 10000
+          },
+          {
+            "rate": 0.052,
+            "over": 20000
+          },
+          {
+            "rate": 0.0555,
+            "over": 25000
+          },
+          {
+            "rate": 0.066,
+            "over": 60000
+          }
+        ]
+      },
+      {
+        "code": "DC",
+        "name": "District of Columbia",
+        "type": "progressive",
+        "rates_tax_year": 2026,
+        "rates": {
+          "min_rate": 0.04,
+          "max_rate": 0.1075
+        },
+        "deduction_exemption_summary": "TY2026: standard deduction $16,100 single / $32,200 joint (tied to federal).",
+        "scheduled_or_recent_changes": "No 2027 change found.",
+        "source_ids": [
+          "tf_states_2026",
+          "mappr_2027"
+        ],
+        "confidence": "verified_secondary",
+        "brackets_single": [
+          {
+            "rate": 0.04,
+            "over": 0
+          },
+          {
+            "rate": 0.06,
+            "over": 10000
+          },
+          {
+            "rate": 0.065,
+            "over": 40000
+          },
+          {
+            "rate": 0.085,
+            "over": 60000
+          },
+          {
+            "rate": 0.0925,
+            "over": 250000
+          },
+          {
+            "rate": 0.0975,
+            "over": 500000
+          },
+          {
+            "rate": 0.1075,
+            "over": 1000000
+          }
+        ]
+      },
+      {
+        "code": "FL",
+        "name": "Florida",
+        "type": "none",
+        "rates_tax_year": 2027,
+        "rates": {
+          "rate": 0
+        },
+        "deduction_exemption_summary": "No individual income tax on wages.",
+        "scheduled_or_recent_changes": "None.",
+        "source_ids": [
+          "tf_states_2026",
+          "mappr_2027"
+        ],
+        "confidence": "verified_secondary"
+      },
+      {
+        "code": "GA",
+        "name": "Georgia",
+        "type": "flat",
+        "rates_tax_year": 2026,
+        "rates": {
+          "rate": 0.0499
+        },
+        "deduction_exemption_summary": "TY2026 after HB 463: standard deduction $15,000 single / $30,000 joint; dependent allowance $5,000.",
+        "scheduled_or_recent_changes": "HB 463 (2026) cut the flat rate from 5.19% to 4.99% retroactive to 2026. A further cut to 4.865% is scheduled for 2027 only if Dec 1 revenue tests are met; as of mid/late December 2026 no 2027 change from 4.99% had been announced, and 2027 withholding guidance still used 4.99%.",
+        "source_ids": [
+          "tf_states_2026",
+          "mappr_2027",
+          "ga_2027",
+          "ga_wh_2027"
+        ],
+        "confidence": "2027_conditional"
+      },
+      {
+        "code": "HI",
+        "name": "Hawaii",
+        "type": "progressive",
+        "rates_tax_year": 2027,
+        "rates": {
+          "min_rate": 0.014,
+          "max_rate": 0.13
+        },
+        "deduction_exemption_summary": "TY2027 (statute): standard deduction $8,000 single or MFS / $16,000 joint / $12,000 head of household.",
+        "scheduled_or_recent_changes": "Act 24 (2026): for tax years beginning after Dec 31, 2026, second and third bracket rates fall to 2.5% and 5%, and a new 13% top bracket applies above $500,000 single / $750,000 HOH / $1,000,000 joint. More changes follow in 2029.",
+        "source_ids": [
+          "tf_states_2026",
+          "mappr_2027",
+          "tpnet_2027",
+          "hi_2027"
+        ],
+        "confidence": "verified_secondary",
+        "brackets_single": [
+          {
+            "rate": 0.014,
+            "over": 0
+          },
+          {
+            "rate": 0.025,
+            "over": 14400
+          },
+          {
+            "rate": 0.05,
+            "over": 19200
+          },
+          {
+            "rate": 0.064,
+            "over": 24000
+          },
+          {
+            "rate": 0.068,
+            "over": 36000
+          },
+          {
+            "rate": 0.072,
+            "over": 48000
+          },
+          {
+            "rate": 0.076,
+            "over": 125000
+          },
+          {
+            "rate": 0.0825,
+            "over": 175000
+          },
+          {
+            "rate": 0.09,
+            "over": 225000
+          },
+          {
+            "rate": 0.1,
+            "over": 275000
+          },
+          {
+            "rate": 0.11,
+            "over": 325000
+          },
+          {
+            "rate": 0.13,
+            "over": 500000
+          }
+        ]
+      },
+      {
+        "code": "ID",
+        "name": "Idaho",
+        "type": "flat",
+        "rates_tax_year": 2026,
+        "rates": {
+          "rate": 0.053
+        },
+        "deduction_exemption_summary": "TY2026: standard deduction $16,100 single / $32,200 joint (federal-linked). 5.3% applies to taxable income over $4,811 single / $9,622 joint.",
+        "scheduled_or_recent_changes": "No 2027 change found.",
+        "source_ids": [
+          "tf_states_2026",
+          "mappr_2027"
+        ],
+        "confidence": "verified_secondary"
+      },
+      {
+        "code": "IL",
+        "name": "Illinois",
+        "type": "flat",
+        "rates_tax_year": 2026,
+        "rates": {
+          "rate": 0.0495
+        },
+        "deduction_exemption_summary": "No standard deduction; TY2026 personal exemption $2,925.",
+        "scheduled_or_recent_changes": "No 2027 change found.",
+        "source_ids": [
+          "tf_states_2026",
+          "mappr_2027"
+        ],
+        "confidence": "verified_secondary"
+      },
+      {
+        "code": "IN",
+        "name": "Indiana",
+        "type": "flat",
+        "rates_tax_year": 2027,
+        "rates": {
+          "rate": 0.029
+        },
+        "deduction_exemption_summary": "TY2026: no standard deduction; personal exemption $1,000 single / $2,000 joint.",
+        "scheduled_or_recent_changes": "Flat rate falls from 2.95% (2026) to 2.90% on Jan 1, 2027, final scheduled step of HB 1001 (2023). County income taxes apply on top.",
+        "source_ids": [
+          "tf_states_2026",
+          "mappr_2027",
+          "tpnet_2027"
+        ],
+        "confidence": "verified_secondary"
+      },
+      {
+        "code": "IA",
+        "name": "Iowa",
+        "type": "flat",
+        "rates_tax_year": 2026,
+        "rates": {
+          "rate": 0.038
+        },
+        "deduction_exemption_summary": "TY2026: standard deduction $16,100 single / $32,200 joint; personal credit $40.",
+        "scheduled_or_recent_changes": "No 2027 change found; Mappr reports the 2027 withholding formula uses 3.8%.",
+        "source_ids": [
+          "tf_states_2026",
+          "mappr_2027"
+        ],
+        "confidence": "verified_secondary"
+      },
+      {
+        "code": "KS",
+        "name": "Kansas",
+        "type": "progressive",
+        "rates_tax_year": 2026,
+        "rates": {
+          "min_rate": 0.052,
+          "max_rate": 0.0558
+        },
+        "deduction_exemption_summary": "TY2026: standard deduction $3,605 single / $8,240 joint; personal exemption $9,160 single / $18,320 joint.",
+        "scheduled_or_recent_changes": "No trigger rate reduction for TY2027 per Kansas DOR (as reported by Mappr).",
+        "source_ids": [
+          "tf_states_2026",
+          "mappr_2027"
+        ],
+        "confidence": "verified_secondary",
+        "brackets_single": [
+          {
+            "rate": 0.052,
+            "over": 0
+          },
+          {
+            "rate": 0.0558,
+            "over": 23000
+          }
+        ]
+      },
+      {
+        "code": "KY",
+        "name": "Kentucky",
+        "type": "flat",
+        "rates_tax_year": 2026,
+        "rates": {
+          "rate": 0.035
+        },
+        "deduction_exemption_summary": "TY2026: standard deduction $3,360.",
+        "scheduled_or_recent_changes": "No trigger cut; Mappr reports 2027 withholding at 3.5%. Local occupational taxes may apply.",
+        "source_ids": [
+          "tf_states_2026",
+          "mappr_2027"
+        ],
+        "confidence": "verified_secondary"
+      },
+      {
+        "code": "LA",
+        "name": "Louisiana",
+        "type": "flat",
+        "rates_tax_year": 2026,
+        "rates": {
+          "rate": 0.03
+        },
+        "deduction_exemption_summary": "TY2026: standard deduction $12,875 single / $25,750 joint.",
+        "scheduled_or_recent_changes": "Flat 3% since 2025; no 2027 change found.",
+        "source_ids": [
+          "tf_states_2026",
+          "mappr_2027"
+        ],
+        "confidence": "verified_secondary"
+      },
+      {
+        "code": "ME",
+        "name": "Maine",
+        "type": "progressive",
+        "rates_tax_year": 2026,
+        "rates": {
+          "min_rate": 0.058,
+          "max_rate": 0.0915
+        },
+        "deduction_exemption_summary": "TY2026 (Tax Foundation, Jan 1, 2026): standard deduction $8,350 single / $16,700 joint; personal exemption $5,300 single. 2027 indexed amounts not verified.",
+        "scheduled_or_recent_changes": "A 2% surcharge on Maine taxable income over $1,000,000 single / $1,500,000 joint / $750,000 MFS applies from tax year 2026, making the top marginal rate 9.15%. Mappr lists Maine 2027 rate schedules as published.",
+        "source_ids": [
+          "tf_states_2026",
+          "mappr_2027",
+          "me_2026"
+        ],
+        "confidence": "verified_secondary",
+        "brackets_single": [
+          {
+            "rate": 0.058,
+            "over": 0
+          },
+          {
+            "rate": 0.0675,
+            "over": 27399
+          },
+          {
+            "rate": 0.0715,
+            "over": 64849
+          },
+          {
+            "rate": 0.0915,
+            "over": 1000000,
+            "note": "7.15% plus 2% surcharge; threshold shown is the TY2026 single threshold"
+          }
+        ]
+      },
+      {
+        "code": "MD",
+        "name": "Maryland",
+        "type": "progressive",
+        "rates_tax_year": 2026,
+        "rates": {
+          "min_rate": 0.02,
+          "max_rate": 0.065
+        },
+        "deduction_exemption_summary": "TY2026: standard deduction $3,350 single / $6,700 joint; personal exemption $3,200.",
+        "scheduled_or_recent_changes": "No 2027 change found. County income taxes apply on top; a separate capital gains surtax is not included.",
+        "source_ids": [
+          "tf_states_2026",
+          "mappr_2027"
+        ],
+        "confidence": "verified_secondary",
+        "brackets_single": [
+          {
+            "rate": 0.02,
+            "over": 0
+          },
+          {
+            "rate": 0.03,
+            "over": 1000
+          },
+          {
+            "rate": 0.04,
+            "over": 2000
+          },
+          {
+            "rate": 0.0475,
+            "over": 3000
+          },
+          {
+            "rate": 0.05,
+            "over": 100000
+          },
+          {
+            "rate": 0.0525,
+            "over": 125000
+          },
+          {
+            "rate": 0.055,
+            "over": 150000
+          },
+          {
+            "rate": 0.0575,
+            "over": 250000
+          },
+          {
+            "rate": 0.0625,
+            "over": 500000
+          },
+          {
+            "rate": 0.065,
+            "over": 1000000
+          }
+        ]
+      },
+      {
+        "code": "MA",
+        "name": "Massachusetts",
+        "type": "progressive",
+        "rates_tax_year": 2026,
+        "rates": {
+          "rate": 0.05,
+          "surtax_rate": 0.04,
+          "top_rate_with_surtax": 0.09
+        },
+        "deduction_exemption_summary": "No standard deduction; TY2026 personal exemption $4,400 single / $8,800 joint.",
+        "scheduled_or_recent_changes": "5% flat plus 4% surtax on taxable income over the millionaire threshold ($1,083,150 in TY2026 per Tax Foundation; Mappr cites $1,107,750 for 2026 and says the 2027 threshold is unpublished).",
+        "source_ids": [
+          "tf_states_2026",
+          "mappr_2027"
+        ],
+        "confidence": "verified_secondary",
+        "notes": "Tax Foundation lists Massachusetts as flat because the base rate is a single 5%; it is listed here as progressive because the 4% surtax creates a second tier (9%) for very high incomes."
+      },
+      {
+        "code": "MI",
+        "name": "Michigan",
+        "type": "flat",
+        "rates_tax_year": 2026,
+        "rates": {
+          "rate": 0.0425
+        },
+        "deduction_exemption_summary": "No standard deduction; TY2026 personal exemption $5,900.",
+        "scheduled_or_recent_changes": "2027 rate may depend on a revenue trigger decided around April 2027 (Mappr). City income taxes (e.g., Detroit) may apply.",
+        "source_ids": [
+          "tf_states_2026",
+          "mappr_2027"
+        ],
+        "confidence": "2027_conditional"
+      },
+      {
+        "code": "MN",
+        "name": "Minnesota",
+        "type": "progressive",
+        "rates_tax_year": 2026,
+        "rates": {
+          "min_rate": 0.0535,
+          "max_rate": 0.0985
+        },
+        "deduction_exemption_summary": "TY2026: standard deduction $15,300 single / $30,600 joint; dependent exemption $5,300. Mappr lists a 2027 single standard deduction of $15,800.",
+        "scheduled_or_recent_changes": "Mappr: 2027 rate table keeps the same rates with inflation-indexed brackets; top rate starts at $209,740 single in 2027.",
+        "source_ids": [
+          "tf_states_2026",
+          "mappr_2027"
+        ],
+        "confidence": "verified_secondary",
+        "brackets_single": [
+          {
+            "rate": 0.0535,
+            "over": 0
+          },
+          {
+            "rate": 0.068,
+            "over": 33310
+          },
+          {
+            "rate": 0.0785,
+            "over": 109430
+          },
+          {
+            "rate": 0.0985,
+            "over": 203150
+          }
+        ]
+      },
+      {
+        "code": "MS",
+        "name": "Mississippi",
+        "type": "flat",
+        "rates_tax_year": 2027,
+        "rates": {
+          "rate": 0.0375,
+          "zero_rate_up_to_taxable_income": 10000
+        },
+        "deduction_exemption_summary": "TY2026: standard deduction $2,300 single / $4,600 joint; personal exemption $6,000 single / $12,000 joint.",
+        "scheduled_or_recent_changes": "Rate on taxable income over $10,000 falls from 4.00% (2026) to 3.75% in 2027 under HB 1 (2025); scheduled 3.5% in 2028, 3.25% in 2029, 3% in 2030. First $10,000 of taxable income is not taxed.",
+        "source_ids": [
+          "tf_states_2026",
+          "mappr_2027",
+          "tpnet_2027"
+        ],
+        "confidence": "verified_secondary",
+        "notes": "Classified flat by Tax Foundation; effectively 0% then one flat rate."
+      },
+      {
+        "code": "MO",
+        "name": "Missouri",
+        "type": "progressive",
+        "rates_tax_year": 2026,
+        "rates": {
+          "min_rate": 0.0,
+          "max_rate": 0.047
+        },
+        "deduction_exemption_summary": "TY2026: standard deduction $16,100 single / $32,200 joint (federal-linked).",
+        "scheduled_or_recent_changes": "No 2027 change found; Mappr cites a top-bracket threshold of $9,744 from the 2027 withholding formula. Missouri exempts capital gains.",
+        "source_ids": [
+          "tf_states_2026",
+          "mappr_2027"
+        ],
+        "confidence": "verified_secondary",
+        "brackets_single": [
+          {
+            "rate": 0.0,
+            "over": 0
+          },
+          {
+            "rate": 0.02,
+            "over": 1348
+          },
+          {
+            "rate": 0.025,
+            "over": 2696
+          },
+          {
+            "rate": 0.03,
+            "over": 4044
+          },
+          {
+            "rate": 0.035,
+            "over": 5392
+          },
+          {
+            "rate": 0.04,
+            "over": 6740
+          },
+          {
+            "rate": 0.045,
+            "over": 8088
+          },
+          {
+            "rate": 0.047,
+            "over": 9436
+          }
+        ]
+      },
+      {
+        "code": "MT",
+        "name": "Montana",
+        "type": "progressive",
+        "rates_tax_year": 2027,
+        "rates": {
+          "min_rate": 0.047,
+          "max_rate": 0.054
+        },
+        "deduction_exemption_summary": "TY2026: standard deduction $16,100 single / $32,200 joint (federal-linked).",
+        "scheduled_or_recent_changes": "HB 337 (2025): top rate falls from 5.65% (2026) to 5.40% in 2027 and the 4.7% band widens. 2027 withholding tables: for single employees the 4.7% band runs on wages up to $81,600 (withholding-table figure, includes withholding adjustments).",
+        "source_ids": [
+          "tf_states_2026",
+          "mappr_2027",
+          "tpnet_2027",
+          "mt_2027"
+        ],
+        "confidence": "verified_secondary"
+      },
+      {
+        "code": "NE",
+        "name": "Nebraska",
+        "type": "progressive",
+        "rates_tax_year": 2027,
+        "rates": {
+          "min_rate": 0.0246,
+          "max_rate": 0.0399
+        },
+        "deduction_exemption_summary": "TY2026: standard deduction $8,850 single / $17,700 joint; personal exemption credit $176.",
+        "scheduled_or_recent_changes": "Top rate falls from 4.55% (2026) to 3.99% in 2027, final step of the LB 754 phase-down.",
+        "source_ids": [
+          "tf_states_2026",
+          "mappr_2027",
+          "tpnet_2027",
+          "ne_2027"
+        ],
+        "confidence": "verified_secondary",
+        "brackets_single": [
+          {
+            "rate": 0.0246,
+            "over": 0
+          },
+          {
+            "rate": 0.0351,
+            "over": 4270
+          },
+          {
+            "rate": 0.0399,
+            "over": 25570
+          }
+        ]
+      },
+      {
+        "code": "NV",
+        "name": "Nevada",
+        "type": "none",
+        "rates_tax_year": 2027,
+        "rates": {
+          "rate": 0
+        },
+        "deduction_exemption_summary": "No individual income tax on wages.",
+        "scheduled_or_recent_changes": "None.",
+        "source_ids": [
+          "tf_states_2026",
+          "mappr_2027"
+        ],
+        "confidence": "verified_secondary"
+      },
+      {
+        "code": "NH",
+        "name": "New Hampshire",
+        "type": "none",
+        "rates_tax_year": 2027,
+        "rates": {
+          "rate": 0
+        },
+        "deduction_exemption_summary": "No tax on wages; interest and dividends tax repealed from 2025.",
+        "scheduled_or_recent_changes": "None.",
+        "source_ids": [
+          "tf_states_2026",
+          "mappr_2027"
+        ],
+        "confidence": "verified_secondary"
+      },
+      {
+        "code": "NJ",
+        "name": "New Jersey",
+        "type": "progressive",
+        "rates_tax_year": 2026,
+        "rates": {
+          "min_rate": 0.014,
+          "max_rate": 0.1075
+        },
+        "deduction_exemption_summary": "No standard deduction; TY2026 personal exemption $1,000 single / $2,000 joint.",
+        "scheduled_or_recent_changes": "No 2027 change found.",
+        "source_ids": [
+          "tf_states_2026",
+          "mappr_2027"
+        ],
+        "confidence": "verified_secondary",
+        "brackets_single": [
+          {
+            "rate": 0.014,
+            "over": 0
+          },
+          {
+            "rate": 0.0175,
+            "over": 20000
+          },
+          {
+            "rate": 0.035,
+            "over": 35000
+          },
+          {
+            "rate": 0.0553,
+            "over": 40000
+          },
+          {
+            "rate": 0.0637,
+            "over": 75000
+          },
+          {
+            "rate": 0.0897,
+            "over": 500000
+          },
+          {
+            "rate": 0.1075,
+            "over": 1000000
+          }
+        ]
+      },
+      {
+        "code": "NM",
+        "name": "New Mexico",
+        "type": "progressive",
+        "rates_tax_year": 2026,
+        "rates": {
+          "min_rate": 0.015,
+          "max_rate": 0.059
+        },
+        "deduction_exemption_summary": "TY2026: standard deduction $16,100 single / $32,200 joint (federal-linked); dependent exemption $4,000.",
+        "scheduled_or_recent_changes": "No 2027 change found.",
+        "source_ids": [
+          "tf_states_2026",
+          "mappr_2027"
+        ],
+        "confidence": "verified_secondary",
+        "brackets_single": [
+          {
+            "rate": 0.015,
+            "over": 0
+          },
+          {
+            "rate": 0.032,
+            "over": 5500
+          },
+          {
+            "rate": 0.043,
+            "over": 16500
+          },
+          {
+            "rate": 0.047,
+            "over": 33500
+          },
+          {
+            "rate": 0.049,
+            "over": 66500
+          },
+          {
+            "rate": 0.059,
+            "over": 210000
+          }
+        ]
+      },
+      {
+        "code": "NY",
+        "name": "New York",
+        "type": "progressive",
+        "rates_tax_year": 2027,
+        "rates": {
+          "min_rate": 0.038,
+          "max_rate": 0.109
+        },
+        "deduction_exemption_summary": "TY2026: standard deduction $8,000 single / $16,050 joint; dependent exemption $1,000.",
+        "scheduled_or_recent_changes": "Bottom five rates each fall 0.1 point for 2027 through 2032, to 3.8%, 4.3%, 5.05%, 5.3% and 5.8% (Tax Law 601). Higher rates unchanged; top 10.9% starts at $25,000,000. NYC resident income tax is separate.",
+        "source_ids": [
+          "tf_states_2026",
+          "mappr_2027",
+          "tpnet_2027"
+        ],
+        "confidence": "verified_secondary",
+        "notes": "Bracket thresholds shown are the TY2026 single thresholds from Tax Foundation; 2027 indexed thresholds not verified. Rates are the 2027 rates.",
+        "brackets_single": [
+          {
+            "rate": 0.038,
+            "over": 0
+          },
+          {
+            "rate": 0.043,
+            "over": 8500
+          },
+          {
+            "rate": 0.0505,
+            "over": 11700
+          },
+          {
+            "rate": 0.053,
+            "over": 13900
+          },
+          {
+            "rate": 0.058,
+            "over": 80650
+          },
+          {
+            "rate": 0.0685,
+            "over": 215400
+          },
+          {
+            "rate": 0.0965,
+            "over": 1077550
+          },
+          {
+            "rate": 0.103,
+            "over": 5000000
+          },
+          {
+            "rate": 0.109,
+            "over": 25000000
+          }
+        ]
+      },
+      {
+        "code": "NC",
+        "name": "North Carolina",
+        "type": "flat",
+        "rates_tax_year": 2027,
+        "rates": {
+          "rate": 0.0349
+        },
+        "deduction_exemption_summary": "TY2026: standard deduction $12,750 single / $25,500 joint.",
+        "scheduled_or_recent_changes": "Flat rate falls from 3.99% (2026) to 3.49% for 2027-2029 under S.L. 2026-41; 3.24% for 2030-2032.",
+        "source_ids": [
+          "tf_states_2026",
+          "mappr_2027",
+          "tpnet_2027"
+        ],
+        "confidence": "verified_secondary"
+      },
+      {
+        "code": "ND",
+        "name": "North Dakota",
+        "type": "progressive",
+        "rates_tax_year": 2026,
+        "rates": {
+          "min_rate": 0.0,
+          "max_rate": 0.025
+        },
+        "deduction_exemption_summary": "TY2026: standard deduction $16,100 single / $32,200 joint (federal-linked).",
+        "scheduled_or_recent_changes": "No 2027 change found; brackets indexed.",
+        "source_ids": [
+          "tf_states_2026",
+          "mappr_2027"
+        ],
+        "confidence": "verified_secondary",
+        "notes": "0% up to $48,475 single (TY2026).",
+        "brackets_single": [
+          {
+            "rate": 0.0,
+            "over": 0
+          },
+          {
+            "rate": 0.0195,
+            "over": 48475
+          },
+          {
+            "rate": 0.025,
+            "over": 244825
+          }
+        ]
+      },
+      {
+        "code": "OH",
+        "name": "Ohio",
+        "type": "flat",
+        "rates_tax_year": 2026,
+        "rates": {
+          "rate": 0.0275,
+          "zero_rate_up_to": 26050
+        },
+        "deduction_exemption_summary": "No standard deduction; TY2026 personal exemption $2,400 (limited by MAGI).",
+        "scheduled_or_recent_changes": "Flat 2.75% on nonbusiness income over $26,050 since 2026. Municipal income taxes may apply.",
+        "source_ids": [
+          "tf_states_2026",
+          "mappr_2027"
+        ],
+        "confidence": "verified_secondary",
+        "notes": "Classified flat by Tax Foundation."
+      },
+      {
+        "code": "OK",
+        "name": "Oklahoma",
+        "type": "progressive",
+        "rates_tax_year": 2026,
+        "rates": {
+          "min_rate": 0.0,
+          "max_rate": 0.045
+        },
+        "deduction_exemption_summary": "TY2026: standard deduction $6,350 single / $12,700 joint; personal exemption $1,000.",
+        "scheduled_or_recent_changes": "Mappr: 2027 withholding tables top out at 4.5%; revenue triggers start from 2028.",
+        "source_ids": [
+          "tf_states_2026",
+          "mappr_2027"
+        ],
+        "confidence": "verified_secondary",
+        "brackets_single": [
+          {
+            "rate": 0.0,
+            "over": 0
+          },
+          {
+            "rate": 0.025,
+            "over": 3750
+          },
+          {
+            "rate": 0.035,
+            "over": 4900
+          },
+          {
+            "rate": 0.045,
+            "over": 7200
+          }
+        ]
+      },
+      {
+        "code": "OR",
+        "name": "Oregon",
+        "type": "progressive",
+        "rates_tax_year": 2026,
+        "rates": {
+          "min_rate": 0.0475,
+          "max_rate": 0.099
+        },
+        "deduction_exemption_summary": "TY2026: standard deduction $2,910 single / $5,820 joint; exemption credit $256.",
+        "scheduled_or_recent_changes": "No 2027 change found.",
+        "source_ids": [
+          "tf_states_2026",
+          "mappr_2027"
+        ],
+        "confidence": "verified_secondary",
+        "brackets_single": [
+          {
+            "rate": 0.0475,
+            "over": 0
+          },
+          {
+            "rate": 0.0675,
+            "over": 4550
+          },
+          {
+            "rate": 0.0875,
+            "over": 11400
+          },
+          {
+            "rate": 0.099,
+            "over": 125000
+          }
+        ]
+      },
+      {
+        "code": "PA",
+        "name": "Pennsylvania",
+        "type": "flat",
+        "rates_tax_year": 2026,
+        "rates": {
+          "rate": 0.0307
+        },
+        "deduction_exemption_summary": "No standard deduction or personal exemption.",
+        "scheduled_or_recent_changes": "No 2027 change found. Local earned income taxes apply.",
+        "source_ids": [
+          "tf_states_2026",
+          "mappr_2027"
+        ],
+        "confidence": "verified_secondary"
+      },
+      {
+        "code": "RI",
+        "name": "Rhode Island",
+        "type": "progressive",
+        "rates_tax_year": 2027,
+        "rates": {
+          "min_rate": 0.0375,
+          "max_rate": 0.0699
+        },
+        "deduction_exemption_summary": "TY2026: standard deduction $11,200 single / $22,400 joint; personal exemption $5,250.",
+        "scheduled_or_recent_changes": "FY2027 budget adds a 1% surtax on taxable income over $1,000,000 for 2027 (2% in 2028, 3% from 2029), threshold indexed. Bracket rates 3.75%, 4.75%, 5.99% unchanged; top combined 6.99%.",
+        "source_ids": [
+          "tf_states_2026",
+          "mappr_2027",
+          "tpnet_2027"
+        ],
+        "confidence": "verified_secondary",
+        "notes": "Bracket thresholds shown are TY2026; 2027 indexed thresholds not verified.",
+        "brackets_single": [
+          {
+            "rate": 0.0375,
+            "over": 0
+          },
+          {
+            "rate": 0.0475,
+            "over": 82050
+          },
+          {
+            "rate": 0.0599,
+            "over": 186450
+          },
+          {
+            "rate": 0.0699,
+            "over": 1000000,
+            "note": "5.99% plus 1% surtax"
+          }
+        ]
+      },
+      {
+        "code": "SC",
+        "name": "South Carolina",
+        "type": "progressive",
+        "rates_tax_year": 2026,
+        "rates": {
+          "min_rate": 0.0199,
+          "max_rate": 0.0521
+        },
+        "deduction_exemption_summary": "TY2026 (Tax Foundation, Jan 1, 2026): standard deduction $8,350 single / $16,700 joint; dependent exemption $4,930.",
+        "scheduled_or_recent_changes": "Act 110 (2026) replaced the old brackets: 1.99% on taxable income up to $29,999, and 5.21% times taxable income minus $966 at $30,000 or more. Beginning 2027 the 5.21% top rate can decrease if revenue projections meet a test; 2027 is provisional until the forecast.",
+        "source_ids": [
+          "tf_states_2026",
+          "mappr_2027",
+          "sc_2026"
+        ],
+        "confidence": "2027_conditional"
+      },
+      {
+        "code": "SD",
+        "name": "South Dakota",
+        "type": "none",
+        "rates_tax_year": 2027,
+        "rates": {
+          "rate": 0
+        },
+        "deduction_exemption_summary": "No individual income tax on wages.",
+        "scheduled_or_recent_changes": "None.",
+        "source_ids": [
+          "tf_states_2026",
+          "mappr_2027"
+        ],
+        "confidence": "verified_secondary"
+      },
+      {
+        "code": "TN",
+        "name": "Tennessee",
+        "type": "none",
+        "rates_tax_year": 2027,
+        "rates": {
+          "rate": 0
+        },
+        "deduction_exemption_summary": "No individual income tax on wages.",
+        "scheduled_or_recent_changes": "None.",
+        "source_ids": [
+          "tf_states_2026",
+          "mappr_2027"
+        ],
+        "confidence": "verified_secondary"
+      },
+      {
+        "code": "TX",
+        "name": "Texas",
+        "type": "none",
+        "rates_tax_year": 2027,
+        "rates": {
+          "rate": 0
+        },
+        "deduction_exemption_summary": "No individual income tax on wages.",
+        "scheduled_or_recent_changes": "None.",
+        "source_ids": [
+          "tf_states_2026",
+          "mappr_2027"
+        ],
+        "confidence": "verified_secondary"
+      },
+      {
+        "code": "UT",
+        "name": "Utah",
+        "type": "flat",
+        "rates_tax_year": 2026,
+        "rates": {
+          "rate": 0.0445
+        },
+        "deduction_exemption_summary": "Utah uses a taxpayer tax credit rather than a standard deduction (TY2026 credit $966 single per Tax Foundation).",
+        "scheduled_or_recent_changes": "SB 60 (2026) cut the flat rate from 4.50% to 4.45% retroactive to 2026. No separate 2027 change found.",
+        "source_ids": [
+          "tf_states_2026",
+          "mappr_2027",
+          "ut_2026"
+        ],
+        "confidence": "verified_secondary"
+      },
+      {
+        "code": "VT",
+        "name": "Vermont",
+        "type": "progressive",
+        "rates_tax_year": 2026,
+        "rates": {
+          "min_rate": 0.0335,
+          "max_rate": 0.0875
+        },
+        "deduction_exemption_summary": "TY2026: standard deduction $7,650 single / $15,300 joint; personal exemption $5,300.",
+        "scheduled_or_recent_changes": "No rate change; brackets indexed.",
+        "source_ids": [
+          "tf_states_2026",
+          "mappr_2027"
+        ],
+        "confidence": "verified_secondary",
+        "brackets_single": [
+          {
+            "rate": 0.0335,
+            "over": 0
+          },
+          {
+            "rate": 0.066,
+            "over": 49400
+          },
+          {
+            "rate": 0.076,
+            "over": 119700
+          },
+          {
+            "rate": 0.0875,
+            "over": 249700
+          }
+        ]
+      },
+      {
+        "code": "VA",
+        "name": "Virginia",
+        "type": "progressive",
+        "rates_tax_year": 2026,
+        "rates": {
+          "min_rate": 0.02,
+          "max_rate": 0.0575
+        },
+        "deduction_exemption_summary": "TY2026: standard deduction $8,750 single / $17,500 joint; personal exemption $930.",
+        "scheduled_or_recent_changes": "Mappr: 2027 withholding unchanged.",
+        "source_ids": [
+          "tf_states_2026",
+          "mappr_2027"
+        ],
+        "confidence": "verified_secondary",
+        "brackets_single": [
+          {
+            "rate": 0.02,
+            "over": 0
+          },
+          {
+            "rate": 0.03,
+            "over": 3000
+          },
+          {
+            "rate": 0.05,
+            "over": 5000
+          },
+          {
+            "rate": 0.0575,
+            "over": 17000
+          }
+        ]
+      },
+      {
+        "code": "WA",
+        "name": "Washington",
+        "type": "none",
+        "rates_tax_year": 2027,
+        "rates": {
+          "rate": 0
+        },
+        "deduction_exemption_summary": "No tax on wages. Washington taxes long-term capital gains: 7%, and 9% on gains over $1,000,000 (TY2026).",
+        "scheduled_or_recent_changes": "A 9.9% tax on income over $1,000,000 is scheduled to start in 2028; court challenge pending.",
+        "source_ids": [
+          "tf_states_2026",
+          "mappr_2027"
+        ],
+        "confidence": "verified_secondary",
+        "notes": "Categorized none because wage income is not taxed."
+      },
+      {
+        "code": "WV",
+        "name": "West Virginia",
+        "type": "progressive",
+        "rates_tax_year": 2026,
+        "rates": {
+          "min_rate": 0.0211,
+          "max_rate": 0.0458
+        },
+        "deduction_exemption_summary": "TY2026: no standard deduction; personal exemption $2,000.",
+        "scheduled_or_recent_changes": "SB 392 (signed March 31, 2026) cut rates 5% retroactive to Jan 1, 2026. No separate 2027 change found.",
+        "source_ids": [
+          "tf_states_2026",
+          "mappr_2027",
+          "wv_2026"
+        ],
+        "confidence": "verified_secondary",
+        "brackets_single": [
+          {
+            "rate": 0.0211,
+            "over": 0
+          },
+          {
+            "rate": 0.0281,
+            "over": 10000
+          },
+          {
+            "rate": 0.0316,
+            "over": 25000
+          },
+          {
+            "rate": 0.0422,
+            "over": 40000
+          },
+          {
+            "rate": 0.0458,
+            "over": 60000
+          }
+        ]
+      },
+      {
+        "code": "WI",
+        "name": "Wisconsin",
+        "type": "progressive",
+        "rates_tax_year": 2026,
+        "rates": {
+          "min_rate": 0.035,
+          "max_rate": 0.0765
+        },
+        "deduction_exemption_summary": "TY2026: standard deduction $13,960 single / $25,840 joint (phases down); personal exemption $700.",
+        "scheduled_or_recent_changes": "No 2027 change found; brackets indexed.",
+        "source_ids": [
+          "tf_states_2026",
+          "mappr_2027"
+        ],
+        "confidence": "verified_secondary",
+        "brackets_single": [
+          {
+            "rate": 0.035,
+            "over": 0
+          },
+          {
+            "rate": 0.044,
+            "over": 15110
+          },
+          {
+            "rate": 0.053,
+            "over": 51950
+          },
+          {
+            "rate": 0.0765,
+            "over": 332720
+          }
+        ]
+      },
+      {
+        "code": "WY",
+        "name": "Wyoming",
+        "type": "none",
+        "rates_tax_year": 2027,
+        "rates": {
+          "rate": 0
+        },
+        "deduction_exemption_summary": "No individual income tax on wages.",
+        "scheduled_or_recent_changes": "None.",
+        "source_ids": [
+          "tf_states_2026",
+          "mappr_2027"
+        ],
+        "confidence": "verified_secondary"
+      }
+    ]
+  },
+  "gaps": [
+    "Georgia 2027 rate: 4.99% unless the HB 463 revenue tests allowed the cut to 4.865%; no official 2027 change was found as of this check.",
+    "South Carolina 2027 top rate: 5.21% unless a revenue-triggered reduction applies; provisional until the forecast.",
+    "Michigan 2027 rate: 4.25% unless a trigger decision around April 2027 changes it.",
+    "Colorado Amendment 87 brackets are enacted by voter approval; Mappr reports a pending legal challenge.",
+    "Most states' 2027 inflation-indexed bracket thresholds and standard deductions were not verified against each state revenue department; deduction summaries are mostly TY2026.",
+    "3.8% Net Investment Income Tax thresholds were not re-verified and are not included.",
+    "State and local payroll items (SDI, paid leave, local income taxes) are noted but not tabulated."
+  ]
+}
